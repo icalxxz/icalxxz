@@ -66,15 +66,6 @@ Building scalable full-stack web platforms, AI-integrated systems, and custom em
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=icalxxz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icalxxz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
-</div>
-
----
-
 <div align="center">
   <sub>Made with focus & curiosity · Bandung, Indonesia</sub>
 </div>
