@@ -58,7 +58,7 @@ Building scalable full-stack web platforms, AI-integrated systems, and custom em
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[aruna.org](https://arunaid.web.id)** | Multi-tenant B2B SaaS for corporate financial management, double-entry ledger, and AI-powered auditing & cashflow forecasting. | `Go` `React` `Vite` `Supabase` `Firebase` `Docker` `Gemini AI` |
+| **[aruna](https://arunaid.web.id)** | Multi-tenant B2B SaaS for corporate financial management, double-entry ledger, and AI-powered auditing & cashflow forecasting. | `Go` `React` `Vite` `Supabase` `Firebase` `Docker` `Gemini AI` |
 | **retro_slut** | Dual-microcontroller portable retro gaming & MP3 player featuring a 3D carousel UI, Tetris, Chrome Dino, and NTP sync. | `ESP32-C3` `STM32F103` `C/C++` `DFPlayer Mini` |
 | **MyMit** | IoT earthquake & tsunami early warning prototype with real-time web monitoring dashboard and Telegram alert integration. | `ESP32-S2` `MPU6050` `SW-420` `React` `Firebase RTDB` |
 | **Eco-Badge** | Sustainability rating web platform with a three-tier traffic-light system and admin phone OTP authentication. | `Node.js` `Express` `Firebase` |
